@@ -30,7 +30,7 @@ class Connor:
 
 ---
 
-## Featured Project: Chess AI
+## Chess AI Game
 
 <div align="center">
 
