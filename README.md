@@ -15,7 +15,7 @@ class Connor:
     def __init__(self):
         self.name        = "Connor"
         self.age         = 20
-        self.university  = "University of York — Computer Science (Year 2)"
+        self.university  = "University of York - Computer Science (Year 2)"
         self.startup     = "Social Hub  (Co-Founder & Director)"
         self.languages   = ["Python", "Java", "JavaScript", "TypeScript"]
         self.stack       = ["Next.js", "React", "Firebase", "Vercel", "Tailwind"]
