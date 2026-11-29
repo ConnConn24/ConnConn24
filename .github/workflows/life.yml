@@ -25,7 +25,7 @@ jobs:
         run: python scripts/life.py
         env:
           GH_USER: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OUT_DIR: dist
 
       - name: Push SVGs to the output branch
