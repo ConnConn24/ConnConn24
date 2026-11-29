@@ -45,6 +45,19 @@ class Connor:
 </div>
 
 
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConnConn24/ConnConn24/output/life-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ConnConn24/ConnConn24/output/life.svg" />
+  <img alt="Conway's Game of Life seeded with my GitHub contributions" src="https://raw.githubusercontent.com/ConnConn24/ConnConn24/output/life.svg" />
+</picture>
+
+</div>
+
+
 ## Codewars
 
 <div align="center">
