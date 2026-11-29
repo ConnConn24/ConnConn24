@@ -7,7 +7,6 @@
 
 </div>
 
----
 ## About Me
 
 ```python
@@ -15,11 +14,12 @@ class Connor:
     def __init__(self):
         self.name        = "Connor"
         self.age         = 20
-        self.university  = "University of York - Computer Science (Year 2)"
+        self.university  = "University of York, Computer Science (Year 2)"
         self.startup     = "Social Hub  (Co-Founder & Director)"
+        self.job         = "Software Engineer"
+        self.freelance   = "Web Dev"
         self.languages   = ["Python", "Java", "JavaScript", "TypeScript"]
-        self.stack       = ["Next.js", "React", "Firebase", "Vercel", "Tailwind"]
-        self.music       = "Grade 8 Guitar · Grade 5 Piano"
+        self.music       = "Grade 8 Guitar, Grade 5 Piano"
 
     def current_move(self):
         return [
@@ -66,4 +66,3 @@ class Connor:
 
 </div>
 
----
