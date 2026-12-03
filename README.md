@@ -1,12 +1,3 @@
-<!-- Profile README for ConnConn24 -->
-
-<div align="center">
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+Prime&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Connor+Hanson;Computer+Science+%40+University+of+York)](https://git.io/typing-svg)
-
-</div>
-
 ### About Me
 
 ```python
